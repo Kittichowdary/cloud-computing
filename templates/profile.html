@@ -1,0 +1,18 @@
+<h2>User Profile</h2>
+
+Username: {{user[1]}} <br>
+First Name: {{user[3]}} <br>
+Last Name: {{user[4]}} <br>
+Email: {{user[5]}} <br>
+Address: {{user[6]}} <br>
+Word Count: {{user[7]}} <br><br>
+
+<form action="/upload/{{user[1]}}" method="post" enctype="multipart/form-data">
+Upload Limerick.txt:
+<input type="file" name="file">
+<input type="submit" value="Upload">
+</form>
+
+<br>
+
+<a href="/download">Download File</a>
